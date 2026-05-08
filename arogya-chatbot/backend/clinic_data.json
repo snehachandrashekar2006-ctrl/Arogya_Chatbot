@@ -1,0 +1,169 @@
+{
+  "clinic": {
+    "name": "Arogya Clinic",
+    "tagline": "Excellence in Healthcare",
+    "address": "42, MG Road, Indiranagar, Bengaluru 560038",
+    "phone": "+91-80-4567-8910",
+    "emergency": "+91-98765-43210",
+    "email": "care@arogyaclinic.in",
+    "hours": {
+      "monday_saturday": "9:00 AM - 8:00 PM",
+      "sunday": "10:00 AM - 2:00 PM (Emergency only)"
+    }
+  },
+  "doctors": [
+    {
+      "name": "Dr. Ramesh Kumar",
+      "specialization": "General Physician",
+      "available_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "timing": "10:00 AM - 2:00 PM",
+      "fee": 300,
+      "experience_years": 15,
+      "languages": [
+        "English",
+        "Hindi",
+        "Kannada"
+      ]
+    },
+    {
+      "name": "Dr. Priya Nair",
+      "specialization": "Cardiologist",
+      "available_days": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "timing": "11:00 AM - 3:00 PM",
+      "fee": 600,
+      "experience_years": 12,
+      "languages": [
+        "English",
+        "Malayalam",
+        "Kannada"
+      ]
+    },
+    {
+      "name": "Dr. Arjun Mehta",
+      "specialization": "Dermatologist",
+      "available_days": [
+        "Saturday"
+      ],
+      "timing": "9:00 AM - 1:00 PM",
+      "fee": 600,
+      "experience_years": 10,
+      "languages": [
+        "English",
+        "Hindi"
+      ]
+    }
+  ],
+  "laboratory": {
+    "hours": "7:00 AM - 11:00 AM (Mon-Sat)",
+    "home_collection": true,
+    "home_collection_notice": "30 minutes advance call required",
+    "tests": [
+      {
+        "name": "CBC",
+        "full_name": "Complete Blood Count",
+        "price": 150
+      },
+      {
+        "name": "Blood Sugar Fasting",
+        "price": 80
+      },
+      {
+        "name": "Blood Sugar PP",
+        "price": 80
+      },
+      {
+        "name": "Lipid Profile",
+        "price": 350
+      },
+      {
+        "name": "Urine Routine",
+        "price": 100
+      },
+      {
+        "name": "Thyroid T3",
+        "price": 200
+      },
+      {
+        "name": "Thyroid T4",
+        "price": 200
+      },
+      {
+        "name": "TSH",
+        "price": 200
+      },
+      {
+        "name": "Thyroid Full Panel",
+        "price": 450
+      },
+      {
+        "name": "LFT",
+        "full_name": "Liver Function Test",
+        "price": 400
+      },
+      {
+        "name": "KFT",
+        "full_name": "Kidney Function Test",
+        "price": 400
+      },
+      {
+        "name": "HbA1c",
+        "price": 350
+      }
+    ]
+  },
+  "services": [
+    "OPD Consultations",
+    "In-house Pharmacy",
+    "X-Ray Imaging",
+    "ECG",
+    "Vaccination",
+    "Minor Procedures and Dressings",
+    "Home Sample Collection"
+  ],
+  "fees": {
+    "general_consultation": 300,
+    "specialist_consultation": 600,
+    "emergency_consultation": 800
+  },
+  "faqs": [
+    {
+      "question": "Do I need an appointment?",
+      "answer": "Walk-ins are welcome. Call +91-80-4567-8910 to pre-book."
+    },
+    {
+      "question": "Is parking available?",
+      "answer": "Yes, street parking is available near the clinic."
+    },
+    {
+      "question": "Do you accept insurance?",
+      "answer": "Yes, we accept major health insurance providers."
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "We accept cash, UPI, and major debit/credit cards."
+    },
+    {
+      "question": "Can I get reports online?",
+      "answer": "Yes, lab reports are available via WhatsApp within 24 hours."
+    },
+    {
+      "question": "What should I bring for my appointment?",
+      "answer": "Please bring a valid ID, previous medical records, and a list of current medications."
+    },
+    {
+      "question": "Are teleconsultations available?",
+      "answer": "Yes, we offer teleconsultations for general and follow-up cases. Call to inquire."
+    },
+    {
+      "question": "Which doctors are available for consultation?",
+      "answer": "We have Dr. Ramesh Kumar (General Physician), Dr. Priya Nair (Cardiologist), and Dr. Arjun Mehta (Dermatologist)."
+    }
+  ]
+}
